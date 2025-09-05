@@ -9,7 +9,12 @@ También estoy interesado en trabajar de manera independiente y poder trabajar c
 
 Actualmente trabajo como Ejecutivo de Cuenta en el sector de TI en Soluciones Táctiles en Elo Touch.
 
-### Donde encontrarme
+## Skills
+<p>
+  <img src="https://skillicons.dev/icons?i=python,sql" />
+</p>
+
+## Donde encontrarme
 
 Puedes contactarme por correo o por mi LinkedIn:
 - www.linkedin.com/in/emilio-alonso-cruz-barrientos-325844183
