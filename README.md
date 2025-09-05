@@ -10,10 +10,10 @@ También estoy interesado en trabajar de manera independiente y poder trabajar c
 Actualmente trabajo como Ejecutivo de Cuenta en el sector de TI en Soluciones Táctiles en Elo Touch.
 
 ## Skills
-<p>
-  <img src="https://skillicons.dev/icons?i=python,sql" />
-</p>
-
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ## Donde encontrarme
 
 Puedes contactarme por correo o por mi LinkedIn:
